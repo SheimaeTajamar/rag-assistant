@@ -1,0 +1,9 @@
+# Esto crea el archivo .gitignore automáticamente
+echo "backend/venv/
+backend/__pycache__/
+backend/*.db
+backend/chroma/
+backend/uploads/
+.env
+node_modules/
+dist/" > .gitignore
